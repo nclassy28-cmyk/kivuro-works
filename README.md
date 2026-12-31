@@ -4,41 +4,34 @@
 
 Founder-led Kenyan creative, campaign production, print, signage, installation and digital development studio.
 
-## Website
-This repository contains the live website source at the repository root:
-- `index.html` — complete responsive one-page website (CSS and JavaScript included)
-- `favicon.svg` — browser icon
+## Website files
+- `index.html` — responsive one-page website (HTML, CSS and JavaScript)
+- `favicon.svg` — browser tab icon
+- `.nojekyll` — tells GitHub Pages to serve this static site without Jekyll processing
 
-## Deploy with Cloudflare Pages (free plan)
-1. Sign in to the Cloudflare dashboard.
-2. Open **Workers & Pages** and choose **Create application**.
-3. Choose **Pages** / **Import an existing Git repository**.
-4. Connect GitHub and select `nclassy28-cmyk/kivuro-works`.
-5. Use these settings:
+## Publish with GitHub Pages (free)
 
-| Setting | Value |
-| --- | --- |
-| Project name | `kivuro-works` |
-| Production branch | `main` |
-| Framework preset | `None` |
-| Build command | Leave blank (or `exit 0`) |
-| Build output directory | `.` |
-| Root directory | Leave blank / repository root |
+The website is prepared to publish directly from the repository root.
 
-6. Choose **Save and Deploy**. Cloudflare will provide a `*.pages.dev` address.
-7. Subsequent commits to `main` trigger automatic deployments.
+1. Open the repository on GitHub: https://github.com/nclassy28-cmyk/kivuro-works
+2. Select **Settings**.
+3. In the left sidebar, open **Pages**.
+4. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+5. Under **Branch**, select **main** and **/(root)**.
+6. Click **Save**.
 
-No build tools, package installation, database, payment gateway or paid software are needed for this static site.
+The public website address will be:
 
-## Contact details shown publicly
-- Phone / WhatsApp: +254 113 627 586
-- Email: ndungujon77@gmail.com
-- Physical print and installation service base: Nyeri Town, Kenya
-- Digital service coverage: Nairobi and Kenya-wide
+https://nclassy28-cmyk.github.io/kivuro-works/
+
+GitHub Pages automatically republishes the site when changes are pushed to the selected branch and folder. The first publication can take a little while.
+
+## Technical notes
+- No build command, package installation, database or paid software is needed.
+- The contact form prepares a WhatsApp message for the visitor to review and send; it does not store submissions online.
+- The repository and published site are public. Only public-facing information should be committed here.
 
 ## Operational notes
-- Pricing is indicative only. Confirm production partner trade costs before issuing a final quotation.
-- Design, print, installation, delivery, transport, tool hire and specialist labour must be quoted as distinct cost lines.
-- The enquiry form opens a pre-filled WhatsApp message. It does not store visitor data.
-- Portfolio-style graphics are original concept artwork, not claims of completed paid client work.
-- No private home address, tax PIN, account credentials or founder photograph is published.
+- Prices are indicative only. Confirm production partner trade costs before issuing a final quotation.
+- Design, print, installation, delivery, transport, tool hire and specialist labour should be quoted as distinct cost lines.
+- Portfolio-style graphics are concept artwork, not claims of completed paid client work.
